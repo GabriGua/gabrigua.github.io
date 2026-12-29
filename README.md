@@ -5,6 +5,8 @@ Sito statico: HTML, CSS e JavaScript, senza dipendenze.
     index.html          contenuti
     css/style.css       stile
     js/base.js          interruttore del movimento, video, utilità
+    js/quadratini.js    motore delle figure a quadratini
+    js/contatti.js      chiusura: busta, copia dell'indirizzo, GitHub
     js/apertura.js      quadratini in apertura, una figura per progetto
     js/progetti.js      Panimator, ricerca locali, PWault
     js/tavolio.js       la serata in sala

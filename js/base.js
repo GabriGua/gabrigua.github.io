@@ -45,13 +45,3 @@ addEventListener('scroll', () => {
   const y = scrollY; if (Math.abs(y - ultimo) < 8) return;
   document.querySelector('.testata').classList.toggle('via', y > ultimo && y > 120); ultimo = y;
 }, { passive: true });
-
-// Su telefono si apre l'app di posta. Su computer spesso non ce n'è una: "Scrivimi" apre Gmail, l'indirizzo si copia
-const avviso = document.getElementById('avviso'), scrivimi = document.getElementById('scrivimi'), indirizzo = document.getElementById('indirizzo');
-async function copiaIndirizzo() {
-  try { await navigator.clipboard.writeText('gabrio.guastella@gmail.com'); avviso.textContent = 'Indirizzo copiato.'; }
-  catch { avviso.textContent = 'Il mio indirizzo è gabrio.guastella@gmail.com'; }
-}
-document.getElementById('copia').onclick = copiaIndirizzo;
-if (matchMedia('(hover: none) and (pointer: coarse)').matches) { scrivimi.href = indirizzo.href; scrivimi.removeAttribute('target'); }
-else indirizzo.onclick = e => { e.preventDefault(); copiaIndirizzo(); };

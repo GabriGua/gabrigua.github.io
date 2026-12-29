@@ -6,15 +6,15 @@
 html{scroll-behavior:smooth;scroll-padding-top:0}
 body{margin:0;background:var(--bosco);color:var(--menta);font:400 18px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
 h1,h2,p,ul,dl,dd,figure{margin:0}ul{padding:0;list-style:none}
-h1,h2,.conto,.contatti h2{font-family:Anybody,Impact,sans-serif;line-height:.86;letter-spacing:-.02em}
+h1,h2,.conto{font-family:Anybody,Impact,sans-serif;line-height:.86;letter-spacing:-.02em}
 h2{font-size:clamp(46px,9.5vw,150px);font-weight:850;font-stretch:110%;text-wrap:balance}
 p{max-width:36em}a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:2px}
 a:hover{text-decoration-thickness:4px}
 :focus-visible{outline:3px solid var(--verde);outline-offset:4px;border-radius:4px}
-.p-tav :focus-visible,.contatti :focus-visible,.p-pwa :focus-visible{outline-color:var(--bosco)}
+.p-tav :focus-visible,.p-pwa :focus-visible{outline-color:var(--bosco)}
 button,.tasto{font:650 17px/1.2 Figtree,sans-serif;color:var(--bosco);background:var(--verde);border:0;border-radius:99px;padding:14px 24px;min-height:48px;display:inline-flex;align-items:center;cursor:pointer;text-decoration:none;transition:border-radius .25s,background .25s}
 button:hover,.tasto:hover{border-radius:10px;background:var(--menta)}
-section,.contatti{padding:clamp(70px,11vw,170px) var(--bordo);position:relative}
+section,footer{padding:clamp(70px,11vw,170px) var(--bordo);position:relative}
 .link{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center;margin-top:26px}
 .tec,.nota{color:var(--fioco);font-size:16px;margin-top:14px}.nota{font-size:15px}
 .segno{display:flex;align-items:center;gap:12px;font-weight:650;margin:0 0 16px}
@@ -30,10 +30,10 @@ section,.contatti{padding:clamp(70px,11vw,170px) var(--bordo);position:relative}
 .testata .riprendi::after{width:0;height:0;border-width:8px 0 8px 13px;border-color:transparent transparent transparent currentColor;margin-left:3px}
 
 .apertura{min-height:max(100svh,600px);padding-top:82px;padding-bottom:30px;display:grid;grid-template:auto 1fr auto auto/minmax(0,1fr) minmax(0,1.55fr);grid-template-areas:"nome nome" "ruolo figura" "intro figura" "voci figura";gap:0 clamp(24px,4vw,70px);background:#0b0f12;transition:background-color .9s,color .9s;overflow:hidden}
-.apertura h1{grid-area:nome;font-size:min(11vw,30svh);font-weight:900;font-stretch:78%;line-height:.92;white-space:nowrap;margin-bottom:clamp(10px,2svh,26px)}
+.apertura h1,.apertura h2{grid-area:nome;font-size:min(11vw,30svh);font-weight:900;font-stretch:78%;line-height:.92;white-space:nowrap;margin-bottom:clamp(10px,2svh,26px)}
 .ruolo{grid-area:ruolo;font:750 clamp(24px,2.5vw,40px)/1.05 Anybody,sans-serif;font-stretch:112%}.intro{grid-area:intro;margin-bottom:22px}
-#figura{grid-area:figura;width:100%;height:0;min-height:100%;touch-action:pan-y;cursor:pointer}
-.voci{grid-area:voci;display:flex;flex-wrap:wrap;gap:8px}.voci a{font-weight:650;font-size:16px;line-height:1.2;padding:11px 16px;border:2px solid;border-radius:99px;text-decoration:none;transition:border-radius .25s}.voci a:hover,.voci .ora{border-radius:8px}.voci .ora{background:currentColor}
+.figura{grid-area:figura;width:100%;height:0;min-height:100%;touch-action:pan-y;cursor:pointer}
+.voci{grid-area:voci;display:flex;flex-wrap:wrap;gap:8px}.voci>*{font-weight:650;font-size:16px;line-height:1.2;padding:11px 16px;border:2px solid;border-radius:99px;text-decoration:none;transition:border-radius .25s}.voci>:hover,.voci .ora{border-radius:8px}.voci button{background:none;color:inherit;min-height:0;font-family:inherit}.voci button:hover{background:none}.voci .ora,.voci .ora:hover{background:currentColor}.apertura h2{padding:0}.apertura h2 a{text-decoration:none}
 .voci .ora{-webkit-text-fill-color:var(--fondo,#0b0f12)}.apertura :focus-visible{outline-color:currentColor}
 
 .p-tre{padding-top:0;background:#080808}
@@ -76,8 +76,7 @@ section,.contatti{padding:clamp(70px,11vw,170px) var(--bordo);position:relative}
 .percorso b{font:800 clamp(24px,3vw,42px)/1.05 Anybody,sans-serif;font-stretch:85%;transition:color .25s}.percorso li:hover b{color:var(--verde)}.percorso time{color:var(--fioco)}
 .percorso dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;margin-top:70px}.percorso dt{font:750 26px/1.1 Anybody,sans-serif;color:var(--lilla);margin-bottom:8px}
 
-.contatti{background:var(--verde);color:#10231d}.contatti h2{font-size:clamp(66px,19.5vw,360px);font-stretch:100%;font-weight:900}.contatti h2 a{text-decoration:none}
-.contatti h2 a:hover{color:#fff;background:#10231d}.contatti div{margin-top:36px;font-size:20px}.contatti p{max-width:none}.contatti .link a{font-weight:650}.contatti .nota{color:#0c3b27;margin-top:50px}.avviso{min-height:1.6em;margin-top:18px;font-weight:650}.contatti button,.contatti .tasto{background:#10231d;color:var(--verde)}.contatti button:hover,.contatti .tasto:hover{background:#fff;color:#10231d}
+.unito{white-space:nowrap}.recapito{font-size:clamp(17px,1.95vw,34px);font-stretch:100%}.recapito a{text-decoration-thickness:3px}#avviso{display:block;font:650 17px/1.5 Figtree,sans-serif;min-height:1.6em;margin-top:8px}
 
 @supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.largo video{animation:avvicina linear both;animation-timeline:view()}}}
 @keyframes avvicina{from{scale:1.35}to{scale:1}}
@@ -88,13 +87,13 @@ section,.contatti{padding:clamp(70px,11vw,170px) var(--bordo);position:relative}
   .percorso li{grid-template-columns:minmax(0,1fr) auto}.percorso li span{grid-column:1/-1;grid-row:2}
 }
 @media(max-width:900px) and (orientation:portrait),(max-width:600px){
-  .apertura{min-height:0;grid-template:none/minmax(0,1fr);grid-template-areas:"nome" "ruolo" "figura" "voci" "intro"}#figura{height:auto;min-height:0;aspect-ratio:4/3;margin:16px 0 18px}.intro{margin:20px 0 0}
+  .apertura{min-height:0;grid-template:none/minmax(0,1fr);grid-template-areas:"nome" "ruolo" "figura" "voci" "intro"}.figura{height:auto;min-height:0;aspect-ratio:4/3;margin:16px 0 18px}.intro{margin:20px 0 0}
 }
 @media(max-width:600px){
   body{font-size:17px}.testata{padding:10px 12px}.testata nav{gap:18px;padding:2px 18px;font-size:16px}
-  .apertura{padding-top:78px}.apertura h1{font-size:21vw;line-height:.84;margin-bottom:14px}.apertura h1 span{display:block}.voci a{font-size:15px;padding:10px 13px}#sala{aspect-ratio:.66}
+  .apertura{padding-top:78px}.apertura h1,.apertura h2{font-size:21vw;line-height:.84;margin-bottom:14px}.apertura h1 span,.apertura h2 span{display:block}.apertura h2{margin-bottom:5.5vw}.voci>*{font-size:15px;padding:10px 13px}#sala{aspect-ratio:.66}
   .percorso li{grid-template-columns:minmax(0,1fr)}.percorso li span{grid-row:auto}.percorso dl{grid-template-columns:minmax(0,1fr)}
-  .p-tre h2,.p-voc h2{font-size:12.4vw}.contatti h2{font-stretch:75%}.barra{flex-wrap:wrap;gap:0 24px}#ora{flex-basis:100%}
+  .p-tre h2,.p-voc h2{font-size:12.4vw}.barra{flex-wrap:wrap;gap:0 24px}#ora{flex-basis:100%}
   .battuta{height:270px}.telefonata canvas{height:290px}.scena{height:128vw}.scena h2{font-size:15.4vw}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}

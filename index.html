@@ -21,7 +21,7 @@
 <section class="apertura" id="inizio">
   <h1>Gabriele <span>Guastella</span></h1>
   <p class="ruolo">AI Developer junior</p>
-  <canvas id="figura" role="img" aria-label="Quadratini che si ricompongono in sette figure, una per progetto: tre pianeti, una creatura verde, una sala con i tavoli, una mappa, una voce, un lucchetto e un uccello"></canvas>
+  <canvas class="figura" id="figura" role="img" aria-label="Quadratini che si ricompongono in sette figure, una per progetto: tre pianeti, una creatura verde, una sala con i tavoli, una mappa, una voce, un lucchetto e un uccello"></canvas>
   <nav class="voci" aria-label="Progetti"><a href="#tre">ThreeBodies</a><a href="#pan">Panimator</a><a href="#tav">Tavolio</a><a href="#loc">Locali senza un sito</a><a href="#voc">Segreteria virtuale</a><a href="#pwa">PWault</a><a href="#fea">Feathered Fury</a></nav>
   <p class="intro">Faccio applicazioni web e automazioni. Qualcuna la scrivo io, qualcuna la faccio scrivere a Claude: accanto a ogni progetto c'è scritto quale delle due.</p>
 </section>
@@ -163,16 +163,17 @@
 </section>
 </main>
 
-<footer class="contatti" id="contatti">
-  <h2><a id="scrivimi" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=gabrio.guastella%40gmail.com" target="_blank" rel="noopener">Scrivimi</a></h2>
-  <div>
-    <p>Cerco progetti reali su cui crescere insieme a un team. 8-10 ore a settimana, da remoto.</p>
-    <p class="link"><button id="copia" type="button">Copia l'indirizzo</button><a id="indirizzo" href="mailto:gabrio.guastella@gmail.com">gabrio.guastella@gmail.com</a><a href="https://github.com/GabriGua">GitHub</a></p>
-    <p class="avviso" id="avviso" role="status"></p>
-  </div>
+<footer class="apertura" id="contatti">
+  <h2><a class="scrivi" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=gabrio.guastella%40gmail.com" target="_blank" rel="noopener">Scrivimi <span>due righe</span></a></h2>
+  <p class="ruolo recapito"><a id="indirizzo" href="mailto:gabrio.guastella@gmail.com">gabrio.guastella@gmail.com</a><span id="avviso" role="status"></span></p>
+  <canvas class="figura" id="busta" role="img" aria-label="Quadratini che formano una busta da cui esce una lettera, poi un foglio con la chiocciola, poi i rami di Git"></canvas>
+  <div class="voci"><a class="scrivi" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=gabrio.guastella%40gmail.com" target="_blank" rel="noopener">Scrivimi</a><button id="copia" type="button">Copia l'indirizzo</button><a href="https://github.com/GabriGua">GitHub</a></div>
+  <p class="intro">Cerco progetti reali su cui crescere insieme a un team. <span class="unito">8-10 ore</span> a settimana, da remoto.</p>
 </footer>
 <script src="js/base.js"></script>
+<script src="js/quadratini.js"></script>
 <script src="js/apertura.js"></script>
+<script src="js/contatti.js"></script>
 <script src="js/progetti.js"></script>
 <script src="js/tavolio.js"></script>
 <script src="js/telefonata.js"></script>
