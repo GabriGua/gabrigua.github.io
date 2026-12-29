@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gabriele Guastella</title>
+<meta name="claude:search" content="Portfolio di uno sviluppatore junior: pagina verde scuro, menta e lilla con quadratini in apertura che si ricompongono nei progetti e progetti che si muovono e si provano. Sito personale, portfolio da sviluppatore.">
+<meta name="description" content="AI Developer junior. Applicazioni web e automazioni: Panimator, ThreeBodies, Tavolio e altri progetti, da guardare e da provare.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/font/anybody-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="salta" href="#progetti">Vai ai progetti</a>
+<header class="testata">
+  <nav aria-label="Pagina"><a href="#progetti">Progetti</a><a href="#percorso">Percorso</a><a href="#contatti">Contatti</a></nav>
+  <button id="ferma" type="button" aria-label="Ferma il movimento"></button>
+</header>
+
+<main>
+<section class="apertura" id="inizio">
+  <h1>Gabriele <span>Guastella</span></h1>
+  <p class="ruolo">AI Developer junior</p>
+  <canvas id="figura" role="img" aria-label="Quadratini che si ricompongono in sette figure, una per progetto: tre pianeti, una creatura verde, una sala con i tavoli, una mappa, una voce, un lucchetto e un uccello"></canvas>
+  <nav class="voci" aria-label="Progetti"><a href="#tre">ThreeBodies</a><a href="#pan">Panimator</a><a href="#tav">Tavolio</a><a href="#loc">Locali senza un sito</a><a href="#voc">Segreteria virtuale</a><a href="#pwa">PWault</a><a href="#fea">Feathered Fury</a></nav>
+  <p class="intro">Faccio applicazioni web e automazioni. Qualcuna la scrivo io, qualcuna la faccio scrivere a Claude: accanto a ogni progetto c'è scritto quale delle due.</p>
+</section>
+
+<div id="progetti">
+
+<section class="p-tre" id="tre">
+  <figure class="schermo largo"><video id="v-tre" src="assets/video/threebodies.mp4" poster="assets/img/threebodies.webp" width="1280" height="640" muted loop playsinline preload="metadata" aria-label="ThreeBodies: tre corpi colorati percorrono un'orbita a forma di otto lasciando una scia"></video></figure>
+  <div class="riga">
+    <h2>ThreeBodies</h2>
+    <div>
+      <p class="segno"><svg viewBox="0 0 33 32" aria-hidden="true"><circle class="p" cx="13" cy="17" r="11"/><circle cx="27" cy="6" r="4"/></svg>Scritto da me, AI come supporto</p>
+      <p>Tre pianeti, la gravità di Newton e quasi sempre il caos. I corpi scappavano dallo schermo: due zoom automatici falliti, poi ho bilanciato la quantità di moto.</p>
+      <p class="tec">JavaScript, p5.js, 2026</p>
+      <p class="link"><a class="tasto" href="https://gabrigua.github.io/ThreeBodies/">Prova il simulatore</a><a href="https://github.com/GabriGua/ThreeBodies">Codice</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="p-pan" id="pan">
+  <div class="testo">
+    <h2>Panimator</h2>
+    <p class="segno"><svg viewBox="0 0 33 32" aria-hidden="true"><circle class="p" cx="13" cy="17" r="11"/><circle cx="27" cy="6" r="4"/></svg>Scritto da me, AI come supporto</p>
+    <p>Un editor per disegnare e animare in pixel art, dentro il browser. Livelli, timeline ed esportazione in GIF e sprite sheet.</p>
+    <p class="tec">JavaScript, 2025</p>
+    <p class="link"><a class="tasto" href="https://gabrigua.github.io/Panimator/">Apri l'editor</a><a href="https://github.com/GabriGua/Panimator">Codice</a></p>
+  </div>
+  <figure class="schermo inclina"><video id="v-pan" src="assets/video/panimator.mp4" poster="assets/img/panimator.webp" width="1440" height="1310" muted loop playsinline preload="metadata" aria-label="Panimator in funzione: una creatura verde con i baffi rimbalza sulla griglia, sotto ci sono i sei fotogrammi"></video></figure>
+</section>
+
+<section class="p-tav" id="tav">
+  <div class="riga">
+    <h2>Tavolio</h2>
+    <div>
+      <p class="segno"><svg viewBox="0 0 33 32" aria-hidden="true"><circle cx="16" cy="16" r="12"/><circle class="p" cx="16" cy="16" r="4.5"/></svg>Codice scritto da Claude, guidato da me</p>
+      <p>Un gestionale per ristoranti, fatto con <a href="https://github.com/gabrielesammatrice">Gabriele Sammatrice</a>. Le prenotazioni funzionano, con demo e test automatici. Il resto è in sviluppo e non ha ancora clienti.</p>
+      <p class="tec">Next.js, TypeScript, PostgreSQL, in sviluppo</p>
+      <p class="link"><a class="tasto" href="#contatti">Chiedimi la demo dal vivo</a></p>
+    </div>
+  </div>
+  <div class="serata">
+    <canvas id="sala" role="img" aria-label="Una sala vista dall'alto: le persone entrano, si siedono ai tavoli prenotati ed escono. Per un gruppo da sette due tavoli si uniscono"></canvas>
+    <div class="barra"><output id="orologio" for="ora">19:00</output><input id="ora" type="range" min="19" max="24" step="0.01" value="19" aria-label="Ora della serata"></div>
+    <p id="esito"></p>
+    <p class="nota">Una serata inventata, disegnata per questa pagina: l'app è diversa.</p>
+  </div>
+</section>
+
+<section class="p-loc" id="loc">
+  <canvas id="mappa" role="img" aria-label="Una mappa di punti viene esplorata a cerchi: alla fine ne restano accesi 18"></canvas>
+  <div class="testo">
+    <p class="conto"><span id="conto">18</span></p>
+    <h2>Locali senza un sito</h2>
+    <p class="segno"><svg viewBox="0 0 33 32" aria-hidden="true"><circle cx="16" cy="16" r="12"/><circle class="p" cx="16" cy="16" r="4.5"/></svg>Codice scritto da Claude, guidato da me</p>
+    <p>Una skill per Claude che cerca le attività senza un sito. Gli script raccolgono i dati e danno un punteggio, l'AI decide solo dove serve giudizio. Al Borgo di Catania ne ha trovate 18.</p>
+    <p class="tec">Claude, Python, 2026</p>
+    <p class="link"><button id="cerca" type="button">Rifai la ricerca</button></p>
+    <p class="nota">Il numero è vero, le posizioni sulla mappa no.</p>
+  </div>
+</section>
+
+<section class="p-siti" id="siti">
+  <h3>Trovato il locale, preparo il sito</h3>
+  <p>Una seconda skill parte da foto, recensioni e menù pubblici e costruisce una bozza su misura, da portare al ristoratore.</p>
+  <ul>
+    <li><a href="https://trattoriasaltimbocca.gabrio-guastella.workers.dev/"><span class="cornice"><img src="assets/img/saltimbocca.webp" width="1280" height="800" alt="Bozza del sito: fondo giallo ocra, granchio, polpo e ostrica incisi attorno all'insegna, titolo Piatti tipici pi tutti i pititti" loading="lazy"></span><b>Trattoria Saltimbocca</b><span class="vai">Apri la bozza</span></a></li>
+    <li><a href="https://pastabistrotcatania.gabrio-guastella.workers.dev/"><span class="cornice"><img src="assets/img/pastabistrot.webp" width="1280" height="800" alt="Bozza del sito: fondo crema, titolo Per chi ama la pasta e non solo, insegna nera e foto del vicolo con i tavoli" loading="lazy"></span><b>Pasta Bistrot</b><span class="vai">Apri la bozza</span></a></li>
+  </ul>
+  <p class="nota">Bozze dimostrative: non sono i siti ufficiali dei due locali.</p>
+</section>
+
+<section class="p-voc" id="voc">
+  <div class="riga">
+    <h2>Segreteria virtuale</h2>
+    <div>
+      <p class="segno"><svg viewBox="0 0 33 32" aria-hidden="true"><circle cx="16" cy="16" r="12"/><circle class="p" cx="16" cy="16" r="4.5"/></svg>Codice scritto da Claude, guidato da me</p>
+      <p>La demo di un agente che risponde al telefono per i fisioterapisti, fatta con <a href="https://github.com/gabrielesammatrice">Gabriele Sammatrice</a>. Ho curato il system prompt e fatto la stessa domanda a più modelli, per confrontare le risposte.</p>
+      <p class="tec">Vapi, 2026</p>
+    </div>
+  </div>
+  <div class="telefonata">
+    <canvas id="voci" aria-hidden="true"></canvas>
+    <p class="chi" id="chi">Chi chiama</p>
+    <p class="battuta" id="battuta"></p>
+    <ul class="capito" aria-label="Cosa ha capito l'agente"><li>Prima visita</li><li>Andrea Galli</li><li>Giovedì 1 ottobre</li><li>Ore 17:00</li><li>Confermato</li></ul>
+    <div class="link"><button id="ascolta" type="button">Ascolta la telefonata</button><p class="nota">Telefonata di prova, accorciata. Studio e nomi sono inventati.</p></div>
+    <audio id="audio" src="assets/audio/telefonata.mp3" preload="none"></audio>
+  </div>
+</section>
+
+<section class="p-pwa" id="pwa">
+  <div class="testo">
+    <h2>PWault</h2>
+    <p class="segno"><svg viewBox="0 0 33 32" aria-hidden="true"><circle class="p" cx="13" cy="17" r="11"/><circle cx="27" cy="6" r="4"/></svg>Scritto da me, AI come supporto</p>
+    <p>Tiene le password sul tuo computer, cifrate con AES-GCM e una chiave ricavata con Argon2id. Si usa da riga di comando; l'interfaccia grafica è incompleta.</p>
+    <p class="tec">Python, 2026</p>
+    <p class="link"><a class="tasto" href="https://github.com/GabriGua/PWault">Guarda il codice</a></p>
+  </div>
+  <div class="cifra">
+    <label for="testo">Scrivi qualcosa, poi cambia una lettera</label>
+    <input id="testo" value="gatto" maxlength="40" autocomplete="off" spellcheck="false">
+    <div id="byte" aria-hidden="true"></div>
+    <p class="nota">Cifrato davvero, qui nel tuo browser, con AES-GCM. Per la chiave uso PBKDF2, che il browser ha già: Argon2id è in PWault. Non scrivere una password vera.</p>
+  </div>
+</section>
+
+<section class="p-fea" id="fea">
+  <div class="scena">
+    <h2>Feathered Fury</h2>
+    <canvas id="stormo" role="img" aria-label="Uno stormo di uccelli in pixel art vola sul titolo e lascia cadere uova, sotto cammina il cacciatore"></canvas>
+  </div>
+  <div class="sotto">
+    <figure><img src="assets/img/feathered-2.webp" width="1389" height="780" alt="Una partita di Feathered Fury al round 4: il cacciatore nel bosco, undici uccelli e uova che cadono" loading="lazy"></figure>
+    <div>
+      <p class="segno">Codice senza AI</p>
+      <p>Uccelli che lanciano uova, un fucile e cinque colpi. Fatto con <a href="https://github.com/gabrielesammatrice">Gabriele Sammatrice</a>: ho curato grafica, interfaccia e audio, e lavorato anche su logica e meccaniche. Logo, menu e pulsanti partono da immagini generate con l'AI.</p>
+      <p class="tec">Unity, C#, gennaio 2025</p>
+      <p class="link"><a class="tasto" href="https://github.com/GabriGua/Feathered-Fury">Guarda il codice</a></p>
+    </div>
+  </div>
+</section>
+</div>
+
+<section class="percorso" id="percorso">
+  <h2>Percorso</h2>
+  <ul>
+    <li><b>Ingegneria informatica</b><span>Università di Catania, primo anno</span><time>dal 2026</time></li>
+    <li><b>Diploma SIA, 100 e lode</b><span>I.T.C.A. Fabio Besta, Ragusa</span><time>2026</time></li>
+    <li><b>AI for Developers</b><span>HackersGen (Sorint.lab), test finale superato</span><time>gennaio 2026</time></li>
+    <li><b>Ricca IT</b><span>Stage a Ragusa: computer da riparare e clienti al telefono</span><time>febbraio-marzo 2025</time></li>
+    <li><b>Hack Your Talent</b><span>Leader del team in un hackathon di tre giorni</span><time>2025</time></li>
+    <li><b>Cork, Irlanda</b><span>Tre settimane sulle applicazioni dell'AI, leader di un gruppo di studenti</span><time>giugno-luglio 2024</time></li>
+  </ul>
+  <dl>
+    <div><dt>Scrivo io</dt><dd>JavaScript, HTML, CSS, Python, C# con Unity, Git</dd></div>
+    <div><dt>Con Claude</dt><dd>Next.js, TypeScript, PostgreSQL, Supabase, agenti vocali, skill</dd></div>
+    <div><dt>Sto studiando</dt><dd>Server, database, API e cybersecurity su TryHackMe</dd></div>
+  </dl>
+</section>
+</main>
+
+<footer class="contatti" id="contatti">
+  <h2><a href="mailto:gabrio.guastella@gmail.com">Scrivimi</a></h2>
+  <div>
+    <p>Cerco progetti reali su cui crescere insieme a un team. 8-10 ore a settimana, da remoto.</p>
+    <p class="link"><a href="mailto:gabrio.guastella@gmail.com">gabrio.guastella@gmail.com</a><button id="copia" type="button">Copia</button><a href="https://github.com/GabriGua">GitHub</a></p>
+  </div>
+</footer>
+<script src="js/base.js"></script>
+<script src="js/apertura.js"></script>
+<script src="js/progetti.js"></script>
+<script src="js/tavolio.js"></script>
+<script src="js/telefonata.js"></script>
+<script src="js/stormo.js"></script>
+</body>
+</html>
