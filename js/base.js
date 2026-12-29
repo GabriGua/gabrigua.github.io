@@ -46,8 +46,11 @@ addEventListener('scroll', () => {
   document.querySelector('.testata').classList.toggle('via', y > ultimo && y > 120); ultimo = y;
 }, { passive: true });
 
-document.getElementById('copia').onclick = async e => {
-  try { await navigator.clipboard.writeText('gabrio.guastella@gmail.com'); e.target.textContent = 'Copiato'; }
-  catch { e.target.textContent = 'Non riuscito'; }
-  setTimeout(() => e.target.textContent = 'Copia', 2000);
-};
+// Su molti computer i link email non aprono niente: l'indirizzo viene anche copiato, e lo si dice
+const avviso = document.getElementById('avviso');
+async function copiaIndirizzo(dopo) {
+  try { await navigator.clipboard.writeText('gabrio.guastella@gmail.com'); avviso.textContent = 'Indirizzo copiato.' + dopo; }
+  catch { avviso.textContent = 'Il mio indirizzo è gabrio.guastella@gmail.com'; }
+}
+document.getElementById('copia').onclick = () => copiaIndirizzo('');
+document.querySelectorAll('a[href^="mailto:"]').forEach(a => a.addEventListener('click', () => copiaIndirizzo(' Se non si è aperta la posta, incollalo nella tua email o usa il pulsante di Gmail.')));
